@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m rk4_oscillator "{"x":1,"v":0,"dt":0.1,"omega":1}"
+py -m rk4_oscillator '{"x":1,"v":0,"dt":0.1,"omega":1}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
