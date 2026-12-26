@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 This performs a single fixed step and does not estimate local error or choose a stable step size. Long simulations need convergence checks and a suitable integration method.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
